@@ -129,7 +129,8 @@ Student Wellness/
     │   └── Sidebar.jsx          - Side navigation
     │
     ├── pages/
-    │   ├── LoginPage.jsx        - Auth page
+    │   ├── LoginPage.jsx        - Auth page (login & sign-up links)
+    │   ├── SignupPage.jsx       - Registration form
     │   ├── StudentDashboard.jsx - Student layout
     │   ├── AdminDashboard.jsx   - Admin layout
     │   │
@@ -361,7 +362,8 @@ Logout
 #### Authentication
 - [ ] Login with student credentials
 - [ ] Login with admin credentials
-- [ ] Login with invalid credentials (error message)
+- [ ] Login with invalid credentials (error message returned from backend simulation)
+- [ ] Signup with existing email (error message)
 - [ ] Logout functionality
 - [ ] Role-based access control
 

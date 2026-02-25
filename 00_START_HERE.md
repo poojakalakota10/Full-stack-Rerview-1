@@ -58,8 +58,9 @@ npm install
 npm run dev
 ```
 
-### Step 4: Login
-Use these demo credentials:
+### Step 4: Login or Sign Up
+If you don't already have an account, click the **Sign up** link on the login page. Accounts are saved in your browser and survive reloads.
+Otherwise, use these demo credentials:
 
 **Student Account:**
 - Email: `student@university.edu`

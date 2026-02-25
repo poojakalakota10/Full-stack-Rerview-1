@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, Link } from 'react-router-dom'
 import '../styles/LoginPage.css'
 
 const LoginPage = ({ onLogin }) => {
@@ -23,8 +23,10 @@ const LoginPage = ({ onLogin }) => {
       return
     }
 
-    // Simulate login
-    onLogin(email, password, role)
+    const err = onLogin(email, password, role)
+    if (err) {
+      setError(err)
+    }
   }
 
   return (
@@ -76,6 +78,13 @@ const LoginPage = ({ onLogin }) => {
             Login
           </button>
         </form>
+
+        <p style={{ marginTop: '1rem', textAlign: 'center' }}>
+          Don't have an account?{' '}
+          <Link to="/signup" style={{ color: '#667eea', textDecoration: 'underline' }}>
+            Sign up
+          </Link>
+        </p>
 
         <div className="demo-info">
           <p><strong>Demo Credentials:</strong></p>

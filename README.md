@@ -32,7 +32,8 @@ src/
 │   ├── Navigation.jsx       # Top navigation bar
 │   └── Sidebar.jsx          # Sidebar navigation
 ├── pages/
-│   ├── LoginPage.jsx        # Authentication page
+│   ├── LoginPage.jsx        # Authentication page (login + signup)
+│   ├── SignupPage.jsx       # User registration page
 │   ├── StudentDashboard.jsx # Student main dashboard
 │   ├── AdminDashboard.jsx   # Admin main dashboard
 │   ├── student/

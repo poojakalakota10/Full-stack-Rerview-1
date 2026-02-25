@@ -52,8 +52,9 @@
 2. ✅ **Sidebar.jsx** - Side navigation menu
 
 ### Page Components (9)
-3. ✅ **LoginPage.jsx** - Authentication page
-4. ✅ **StudentDashboard.jsx** - Student main layout
+3. ✅ **LoginPage.jsx** - Authentication page (supports login/sign-up links)
+4. ✅ **SignupPage.jsx** - Registration page
+5. ✅ **StudentDashboard.jsx** - Student main layout
 5. ✅ **AdminDashboard.jsx** - Admin main layout
 6. ✅ **StudentHome.jsx** - Student dashboard/home
 7. ✅ **ResourcesPage.jsx** - Health resources library

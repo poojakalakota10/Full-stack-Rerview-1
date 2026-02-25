@@ -86,7 +86,8 @@ Student Wellness/
 │   │   └── Sidebar.jsx                 # Sidebar navigation
 │   │
 │   ├── pages/
-│   │   ├── LoginPage.jsx               # Authentication page
+│   │   ├── LoginPage.jsx               # Authentication page (login + signup)
+│   │   ├── SignupPage.jsx              # Registration page
 │   │   ├── StudentDashboard.jsx        # Student main layout
 │   │   ├── AdminDashboard.jsx          # Admin main layout
 │   │   ├── student/

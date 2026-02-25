@@ -24,9 +24,11 @@
 
 ### Login Process
 
-1. Choose your role: **Student** or **Admin**
-2. Enter credentials (see Demo Credentials below)
-3. Click **Login**
+1. If you're new, click the **Sign up** link below the form to create an account.
+2. Choose your role: **Student** or **Admin**
+3. Enter credentials (see Demo Credentials below) or use your newly registered email/password
+4. Click **Login**
+5. If the email/password combination is incorrect, an "Invalid email or password" message will appear.
 
 #### Demo Credentials
 
@@ -37,6 +39,8 @@
 **Admin Account:**
 - Email: `admin@university.edu`
 - Password: `admin123`
+
+> Accounts you create via the Sign up page are stored in your browser's `localStorage`. You can close the tab or reload and the email/password will still work later (until you clear storage).
 
 ---
 
